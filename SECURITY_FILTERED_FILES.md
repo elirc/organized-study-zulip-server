@@ -1,0 +1,64 @@
+# Publication filtering notice
+
+This private study/project import omits local credentials, secret-like fixtures, generated dependencies, build output, databases, and files incompatible with GitHub's size limits.
+
+## Files omitted after secret scanning
+
+- `zulip\api_docs\create-scheduled-message.md`
+- `zulip\api_docs\outgoing-webhook-payload.md`
+- `zulip\api_docs\send-message.md`
+- `zulip\corporate\tests\stripe_fixtures\card_attached_to_customer_but_payment_fails--Invoice.pay.1.json`
+- `zulip\corporate\tests\stripe_fixtures\replace_payment_method--Invoice.pay.2.json`
+- `zulip\corporate\tests\stripe_fixtures\replace_payment_method--SetupIntent.create.2.json`
+- `zulip\docs\production\deployment.md`
+- `zulip\starlight_help\src\content\docs\deploying-bots.mdx`
+- `zulip\starlight_help\src\content\docs\import-from-microsoft-teams.mdx`
+- `zulip\templates\zerver\integrations\hubot.md`
+- `zulip\templates\zerver\integrations\include\change-zulip-config-file.md`
+- `zulip\tools\zulip-export\zulip-export`
+- `zulip\web\tests\settings_bots.test.cjs`
+- `zulip\zerver\data_import\slack.py`
+- `zulip\zerver\openapi\python_examples.py`
+- `zulip\zerver\openapi\zulip.yaml`
+- `zulip\zerver\tests\fixtures\apple\token_gen_private_key`
+- `zulip\zerver\tests\test_events.py`
+- `zulip\zerver\tests\test_markdown.py`
+- `zulip\zerver\tests\test_openapi.py`
+- `zulip\zerver\tests\test_push_registration.py`
+- `zulip\zerver\webhooks\jotform\fixtures\response.multipart`
+- `zulip\zerver\webhooks\notion\fixtures\verification.json`
+- `zulip\zerver\webhooks\notion\tests.py`
+- `zulip\zerver\webhooks\openproject\fixtures\attachment_created.json`
+- `zulip\zerver\webhooks\pagerduty\fixtures\acknowledge_v2.json`
+- `zulip\zerver\webhooks\pagerduty\fixtures\assign_v2.json`
+- `zulip\zerver\webhooks\pagerduty\fixtures\resolve_v2.json`
+- `zulip\zerver\webhooks\pagerduty\fixtures\trigger_v2.json`
+- `zulip\zerver\webhooks\pagerduty\fixtures\trigger_without_assignee_v2.json`
+- `zulip\zerver\webhooks\pagerduty\fixtures\unsupported_v2.json`
+- `zulip\zerver\webhooks\patreon\fixtures\members_create.json`
+- `zulip\zerver\webhooks\patreon\fixtures\members_delete.json`
+- `zulip\zerver\webhooks\patreon\fixtures\members_pledge_create.json`
+- `zulip\zerver\webhooks\patreon\fixtures\members_pledge_create_paid_post.json`
+- `zulip\zerver\webhooks\patreon\fixtures\members_pledge_delete.json`
+- `zulip\zerver\webhooks\patreon\fixtures\members_pledge_update.json`
+- `zulip\zerver\webhooks\patreon\fixtures\members_update.json`
+- `zulip\zerver\webhooks\slack\fixtures\challenge_handshake_payload.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_from_slack_bridge_bot.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_from_slack_integration_bot.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_with_bullet_points.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_with_channel_and_user_mentions.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_with_channel_mentions.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_with_code_block.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_with_complex_formatted_mentions.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_with_complex_formatted_texts.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_with_formatted_texts.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_with_image_files.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_with_inline_code.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_with_normal_text.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_with_ordered_list.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_with_quote_block.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_with_user_mentions.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_with_variety_files.json`
+- `zulip\zerver\webhooks\slack\fixtures\message_with_workspace_mentions.json`
+- `zulip\zerver\webhooks\thinkst\fixtures\canarytoken_msword.json`
+- `zulip\zerver\webhooks\thinkst\fixtures\canarytoken_remote_image.json`
